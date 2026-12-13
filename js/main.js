@@ -106,34 +106,59 @@ document.addEventListener('DOMContentLoaded', function () {
   };
   var DAY_NAMES = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
   function fmt(h) { var hh = Math.floor(h), mm = Math.round((h - hh) * 60); return hh + ':' + (mm < 10 ? '0' : '') + mm; }
+  // Días cerrados (MM-DD): Navidad y Año Nuevo
+  var CLOSED_DAYS = ['12-25', '01-01'];
   function santiagoNow() {
     try {
       var parts = new Intl.DateTimeFormat('en-US', {
-        timeZone: 'America/Santiago', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false
+        timeZone: 'America/Santiago', weekday: 'short', hour: 'numeric', minute: 'numeric',
+        year: 'numeric', month: '2-digit', day: '2-digit', hour12: false
       }).formatToParts(new Date());
       var map = {};
       parts.forEach(function (p) { map[p.type] = p.value; });
       var days = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
       var hour = parseInt(map.hour, 10) % 24;
-      return { day: days[map.weekday], time: hour + parseInt(map.minute, 10) / 60 };
+      return { day: days[map.weekday], time: hour + parseInt(map.minute, 10) / 60,
+        ymd: map.year + '-' + map.month + '-' + map.day };
     } catch (err) {
       var d = new Date();
-      return { day: d.getDay(), time: d.getHours() + d.getMinutes() / 60 };
+      var p2 = function (n) { return (n < 10 ? '0' : '') + n; };
+      return { day: d.getDay(), time: d.getHours() + d.getMinutes() / 60,
+        ymd: d.getFullYear() + '-' + p2(d.getMonth() + 1) + '-' + p2(d.getDate()) };
     }
   }
+  function addDays(ymd, n) {
+    var d = new Date(ymd + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n);
+    return d.toISOString().slice(0, 10);
+  }
+  function isClosedDay(ymd) { return CLOSED_DAYS.indexOf(ymd.slice(5)) !== -1; }
   function openStatus() {
     var now = santiagoNow();
     var today = HOURS[now.day];
-    if (today && now.time >= today[0] && now.time < today[1]) {
+    var closedToday = isClosedDay(now.ymd);
+    if (!closedToday && today && now.time >= today[0] && now.time < today[1]) {
       var left = today[1] - now.time;
       return { open: true, text: left <= 1 ? 'Abierto · cierra pronto (' + fmt(today[1]) + ')' : 'Abierto ahora · hasta las ' + fmt(today[1]) };
     }
-    if (today && now.time < today[0]) {
+    if (!closedToday && today && now.time < today[0]) {
       return { open: false, text: 'Cerrado · abrimos hoy a las ' + fmt(today[0]) };
     }
-    var nextDay = (now.day + 1) % 7;
-    return { open: false, text: 'Cerrado · abrimos mañana ' + DAY_NAMES[nextDay] + ' a las ' + fmt(HOURS[nextDay][0]) };
+    for (var i = 1; i <= 7; i++) {
+      var ymd = addDays(now.ymd, i);
+      if (isClosedDay(ymd)) continue;
+      var dow = (now.day + i) % 7;
+      var when = i === 1 ? 'mañana ' + DAY_NAMES[dow] : 'el ' + DAY_NAMES[dow];
+      return { open: false, text: (closedToday ? 'Cerrado por feriado' : 'Cerrado') + ' · abrimos ' + when + ' a las ' + fmt(HOURS[dow][0]) };
+    }
+    return { open: false, text: 'Cerrado' };
   }
+  // Contenido de temporada: se oculta solo después de su fecha (data-until="AAAA-MM-DD")
+  (function () {
+    var hoy = santiagoNow().ymd;
+    document.querySelectorAll('[data-until]').forEach(function (el) {
+      if (hoy > el.getAttribute('data-until')) el.hidden = true;
+    });
+  })();
   function paintStatus() {
     var st = openStatus();
     document.querySelectorAll('[data-open-status]').forEach(function (el) {

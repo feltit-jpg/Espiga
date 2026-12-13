@@ -937,3 +937,57 @@ section[id]{ scroll-margin-top: 76px; }
 /* ===== Botones flotantes: ocultos mientras se ve la portada ===== */
 .float-stack{ transition: opacity .3s ease, transform .3s ease, visibility .3s; }
 .float-stack--hidden{ opacity: 0; visibility: hidden; transform: translateY(16px); pointer-events: none; }
+
+/* =====================================================================
+   NAVIDAD 2026 (se oculta sola desde el 2 de enero vía data-until)
+   ===================================================================== */
+[hidden]{ display:none !important; }
+.xmas-bar{
+  display:block; text-align:center; padding: 10px 16px;
+  background: #7a1414; color: #fff7ea; font-size: 14px; font-weight:500; letter-spacing:.01em;
+}
+.xmas-bar strong{ text-decoration: underline; text-underline-offset: 3px; margin-left:4px; }
+.xmas-bar:hover{ background:#651010; }
+.main-nav a.nav-xmas{ color:#7a1414; }
+.holiday-note{ color:#7a1414; font-weight:600; }
+
+.navidad-section{
+  background: #7a1414;
+  background-image: radial-gradient(circle at 15% 10%, rgba(255,255,255,.07) 0 2px, transparent 3px),
+                    radial-gradient(circle at 70% 40%, rgba(255,255,255,.06) 0 2px, transparent 3px),
+                    radial-gradient(circle at 40% 80%, rgba(255,255,255,.05) 0 2px, transparent 3px);
+  background-size: 140px 140px, 190px 190px, 230px 230px;
+  color: #fff7ea; scroll-margin-top: 70px;
+}
+.navidad-section .eyebrow{ color:#f3d9a4; }
+.navidad-section .eyebrow::before{ background:#f3d9a4; }
+.navidad-section h2{ color:#fff7ea; }
+.navidad-section .section-head p{ color: rgba(255,247,234,.88); }
+.nav-actions{ display:flex; gap:14px; align-items:center; justify-content:center; flex-wrap:wrap; margin-top: 18px; }
+.nav-closed{ font-size:13px; color:#f3d9a4; font-weight:600; }
+.nav-group{ margin-top: 44px; }
+.nav-group h3, .nav-col h3{
+  font-size: 24px; color:#fff7ea; margin-bottom: 18px; display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 12px;
+}
+.nav-group h3 small, .nav-col h3 small{ font-family: var(--font-sans); font-size: 13px; font-weight:500; color:#f3d9a4; }
+.nav-grid{ display:grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.nav-item{ background:#fff7ea; color: var(--dark); border-radius: 12px; overflow:hidden; display:flex; flex-direction:column; box-shadow: 0 10px 26px rgba(0,0,0,.18); }
+.nav-item img{ width:100%; aspect-ratio: 4/3; object-fit:cover; display:block; }
+.nav-item-body{ padding: 16px 18px 18px; display:flex; flex-direction:column; gap:6px; flex:1; }
+.nav-item-body h4{ font-family: var(--font-serif); font-size: 20px; margin:0; }
+.nav-item-body p{ font-size: 14px; color:#514f48; margin:0; text-align:left; flex:1; }
+.nav-prices{ display:flex; gap: 10px; margin-top: 8px; }
+.nav-prices span{ flex:1; background: var(--cream); border-radius: 8px; padding: 8px 10px; font-family: var(--font-serif); font-weight:600; font-size: 17px; text-align:center; }
+.nav-prices small{ display:block; font-family: var(--font-sans); font-size: 11px; font-weight:600; color: var(--gold-dark); text-transform: uppercase; letter-spacing:.06em; }
+.nav-cols{ display:grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 48px; }
+.nav-col{ background:#fff7ea; color: var(--dark); border-radius: 12px; padding: 24px 26px; }
+.nav-col h3{ color: var(--dark); }
+.nav-col h3 small{ color: var(--gold-dark); }
+.nav-col .menu-item{ border-bottom-color: rgba(3,23,12,.14); }
+.nav-cta-bottom{ margin-top: 20px; }
+@media (max-width: 980px){ .nav-grid{ grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 760px){
+  .nav-cols{ grid-template-columns: 1fr; }
+  .xmas-bar{ font-size: 13px; padding: 9px 12px; }
+}
+@media (max-width: 520px){ .nav-grid{ grid-template-columns: 1fr; } }

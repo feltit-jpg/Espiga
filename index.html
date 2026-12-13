@@ -33,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=9">
+<link rel="stylesheet" href="css/style.css?v=10">
 
 <!-- Open Graph / redes sociales -->
 <meta property="og:title" content="Espiga Panadería &amp; Cafetería — Providencia">
@@ -84,6 +84,10 @@
     {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "15:00"},
     {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "14:00"}
   ],
+  "specialOpeningHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "validFrom": "2026-12-25", "validThrough": "2026-12-25", "opens": "00:00", "closes": "00:00"},
+    {"@type": "OpeningHoursSpecification", "validFrom": "2027-01-01", "validThrough": "2027-01-01", "opens": "00:00", "closes": "00:00"}
+  ],
   "potentialAction": {
     "@type": "OrderAction",
     "target": [
@@ -100,6 +104,7 @@
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N959W853" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
 <a class="skip-link" href="#menu">Saltar al menú</a>
+<a class="xmas-bar" href="#navidad" data-until="2027-01-01" data-track="navidad" data-loc="barra_superior">🎄 Llegó la Navidad a Espiga: bocados para compartir · <strong>Ver y encargar</strong></a>
 <!-- ===================== HEADER ===================== -->
 <header class="site-header">
   <div class="container header-inner">
@@ -109,6 +114,7 @@
     </a>
 
     <nav class="main-nav" id="main-nav" aria-label="Principal">
+      <a href="#navidad" class="nav-xmas" data-until="2027-01-01">Navidad</a>
       <a href="#menu">Menú</a>
       <a href="#encargos">Encargos</a>
       <a href="#nosotros">Nosotros</a>
@@ -162,6 +168,104 @@
       <li><span class="hx-stars" aria-hidden="true">★★★★★</span> <strong>4,8</strong> en Google · 69 reseñas</li>
       <li><em>“Vale la pena desviarse”</em> — Ruperto de Nola</li>
     </ul>
+  </div>
+</section>
+
+<!-- ===================== NAVIDAD (diciembre) ===================== -->
+<section class="section navidad-section" id="navidad" data-until="2027-01-01">
+  <div class="container">
+    <div class="section-head center">
+      <div class="eyebrow" style="justify-content:center;">Llegó la Navidad a Espiga</div>
+      <h2>Bocados para compartir</h2>
+      <p>Una selección artesanal de sabores, pensada para cada encuentro de fin de año. Pregunta por stock o haz tu pedido por WhatsApp.</p>
+      <div class="nav-actions">
+        <a href="https://wa.me/56958963440?text=Hola%20Espiga%2C%20quiero%20encargar%20bocados%20de%20Navidad%3A%20" target="_blank" rel="noopener" class="btn btn-gold" data-track="whatsapp" data-loc="navidad">Encargar por WhatsApp</a>
+        <span class="nav-closed">Cerrado el 25 de diciembre y el 1 de enero</span>
+      </div>
+    </div>
+
+    <div class="nav-group">
+      <h3>Pack tapaditos <small>Pan de mesa clásicos, frescos y coloridos</small></h3>
+      <div class="nav-grid">
+          <article class="nav-item"><img src="assets/img/nav-tapadito-fresco.webp" alt="Tapadito fresco de queso crema, ciboulette y tomate" width="378" height="473" loading="lazy">
+            <div class="nav-item-body"><h4>Fresco</h4><p>Queso crema, ciboulette y tomate.</p>
+              <div class="nav-prices"><span><small>5 un.</small> $5.990</span><span><small>10 un.</small> $9.990</span></div>
+            </div>
+          </article>
+          <article class="nav-item"><img src="assets/img/nav-tapadito-mediterraneo.webp" alt="Tapadito mediterráneo de hummus y pimentones" width="378" height="473" loading="lazy">
+            <div class="nav-item-body"><h4>Mediterráneo</h4><p>Hummus y mix de pimentones asados.</p>
+              <div class="nav-prices"><span><small>5 un.</small> $5.990</span><span><small>10 un.</small> $9.990</span></div>
+            </div>
+          </article>
+          <article class="nav-item"><img src="assets/img/nav-tapadito-campo.webp" alt="Tapadito campo de jamón acaramelado y pesto" width="378" height="473" loading="lazy">
+            <div class="nav-item-body"><h4>Campo</h4><p>Jamón acaramelado, pesto y queso crema.</p>
+              <div class="nav-prices"><span><small>5 un.</small> $7.990</span><span><small>10 un.</small> $13.990</span></div>
+            </div>
+          </article>
+      </div>
+    </div>
+
+    <div class="nav-group">
+      <h3>Pack mini croissant <small>30 g · franceses, delicados y tradicionales</small></h3>
+      <div class="nav-grid">
+          <article class="nav-item"><img src="assets/img/nav-mini-croissant-clasico.webp" alt="Mini croissant de queso y jamón" width="378" height="473" loading="lazy">
+            <div class="nav-item-body"><h4>Clásico</h4><p>Queso y jamón.</p>
+              <div class="nav-prices"><span><small>5 un.</small> $10.490</span><span><small>10 un.</small> $18.990</span></div>
+            </div>
+          </article>
+          <article class="nav-item"><img src="assets/img/nav-mini-croissant-gourmet.webp" alt="Mini croissant gourmet de roastbeef" width="378" height="473" loading="lazy">
+            <div class="nav-item-body"><h4>Gourmet</h4><p>Roastbeef, queso mantecoso, cebolla caramelizada y mostaza.</p>
+              <div class="nav-prices"><span><small>5 un.</small> $14.990</span><span><small>10 un.</small> $27.990</span></div>
+            </div>
+          </article>
+          <article class="nav-item"><img src="assets/img/nav-mini-croissant-salmon.webp" alt="Mini croissant de salmón" width="378" height="473" loading="lazy">
+            <div class="nav-item-body"><h4>Salmón</h4><p>Salmón, queso crema, ciboulette y rúcula.</p>
+              <div class="nav-prices"><span><small>5 un.</small> $13.990</span><span><small>10 un.</small> $25.990</span></div>
+            </div>
+          </article>
+      </div>
+    </div>
+
+    <div class="nav-group">
+      <h3>Pack mini ciabatta <small>50 g · sabores mediterráneos e ingredientes nobles</small></h3>
+      <div class="nav-grid">
+          <article class="nav-item"><img src="assets/img/nav-mini-ciabatta-cabra.webp" alt="Mini ciabatta de queso de cabra" width="378" height="473" loading="lazy">
+            <div class="nav-item-body"><h4>Cabra</h4><p>Queso de cabra, tomate fresco y aceitunas negras.</p>
+              <div class="nav-prices"><span><small>5 un.</small> $10.990</span><span><small>10 un.</small> $19.990</span></div>
+            </div>
+          </article>
+          <article class="nav-item"><img src="assets/img/nav-mini-ciabatta-huerta.webp" alt="Mini ciabatta de la huerta" width="378" height="473" loading="lazy">
+            <div class="nav-item-body"><h4>De la huerta</h4><p>Vegetales salteados, berenjena, zapallo italiano, pesto y hummus.</p>
+              <div class="nav-prices"><span><small>5 un.</small> $9.490</span><span><small>10 un.</small> $16.990</span></div>
+            </div>
+          </article>
+          <article class="nav-item"><img src="assets/img/nav-mini-ciabatta-serrano.webp" alt="Mini ciabatta de jamón serrano" width="378" height="473" loading="lazy">
+            <div class="nav-item-body"><h4>Serrano</h4><p>Jamón serrano, mozzarella, pesto y rúcula.</p>
+              <div class="nav-prices"><span><small>5 un.</small> $13.990</span><span><small>10 un.</small> $25.990</span></div>
+            </div>
+          </article>
+      </div>
+    </div>
+
+    <div class="nav-cols">
+      <div class="nav-col">
+        <h3>Bollería y tortas para compartir</h3>
+          <div class="menu-item"><div><div class="menu-item-name">Pack medialuna</div><div class="menu-item-desc">60 g · 10 unidades</div></div><div class="menu-item-price">$11.990</div></div>
+          <div class="menu-item"><div><div class="menu-item-name">Pack medialuna rellena</div><div class="menu-item-desc">60 g · 10 unidades</div></div><div class="menu-item-price">$19.990</div></div>
+          <div class="menu-item"><div><div class="menu-item-name">Galletón chunky</div><div class="menu-item-desc">5 unidades</div></div><div class="menu-item-price">$11.990</div></div>
+          <div class="menu-item"><div><div class="menu-item-name">Kuchen de nuez</div><div class="menu-item-desc">12 personas</div></div><div class="menu-item-price">$28.000</div></div>
+          <div class="menu-item"><div><div class="menu-item-name">Torta caluga</div><div class="menu-item-desc">12 personas</div></div><div class="menu-item-price">$30.000</div></div>
+          <div class="menu-item"><div><div class="menu-item-name">Pie de limón</div><div class="menu-item-desc">12 personas</div></div><div class="menu-item-price">$22.000</div></div>
+      </div>
+      <div class="nav-col">
+        <h3>A pedido <small>48 hrs de anticipación</small></h3>
+          <div class="menu-item"><div><div class="menu-item-name">Pan de mesa chico</div><div class="menu-item-desc">28 g</div></div><div class="menu-item-price">20 x $4.000</div></div>
+          <div class="menu-item"><div><div class="menu-item-name">Pan de mesa mediano</div><div class="menu-item-desc">50 g</div></div><div class="menu-item-price">20 x $7.500</div></div>
+          <div class="menu-item"><div><div class="menu-item-name">Pan de hamburguesa</div></div><div class="menu-item-price">6 x $4.500</div></div>
+          <div class="menu-item"><div><div class="menu-item-name">Pan de completo</div></div><div class="menu-item-price">6 x $4.500</div></div>
+        <a href="https://wa.me/56958963440?text=Hola%20Espiga%2C%20quiero%20encargar%20bocados%20de%20Navidad%3A%20" target="_blank" rel="noopener" class="btn btn-gold nav-cta-bottom" data-track="whatsapp" data-loc="navidad_abajo">Hacer mi pedido de Navidad</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -317,8 +421,9 @@
         <div class="menu-group">
           <h3>Bollería &amp; pastelería</h3>
           <div class="menu-grid">
-            <div class="menu-item"><div><div class="menu-item-name">Medialuna</div></div><div class="menu-item-price">$990</div></div>
-            <div class="menu-item"><div><div class="menu-item-name">Pan de chocolate</div></div><div class="menu-item-price">$1.790</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Medialuna</div></div><div class="menu-item-price">$1.290</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Medialuna rellena</div></div><div class="menu-item-price">$1.590</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Pan de chocolate</div></div><div class="menu-item-price">$2.190</div></div>
             <div class="menu-item"><div><div class="menu-item-name">Muffin NZJC</div></div><div class="menu-item-price">$1.790</div></div>
             <div class="menu-item"><div><div class="menu-item-name">Tarta variedades</div><div class="menu-item-desc">Manzana o frambuesa</div></div><div class="menu-item-price">$1.790</div></div>
             <div class="menu-item"><div><div class="menu-item-name">Muffin plátano y avena</div><div class="menu-item-desc">Sin gluten</div></div><div class="menu-item-price">$2.700</div></div>
@@ -350,17 +455,18 @@
           <div class="menu-grid">
             <div class="menu-item"><div><div class="menu-item-name">Jamón queso</div><div class="menu-item-desc">Queso mantecoso y jamón de pierna acaramelado</div></div><div class="menu-item-price">$5.000</div></div>
             <div class="menu-item"><div><div class="menu-item-name">Cabra</div><div class="menu-item-desc">Tomate fresco, queso de cabra y aceitunas negras</div></div><div class="menu-item-price">$5.800</div></div>
-            <div class="menu-item"><div><div class="menu-item-name">Vegano</div><div class="menu-item-desc">Vegetales salteados, berenjena, zapallo italiano, hummus, cilantro o pimentón</div></div><div class="menu-item-price">$6.400</div></div>
-            <div class="menu-item"><div><div class="menu-item-name">Salmón</div><div class="menu-item-desc">Ahumado en frío, palta, queso crema y ciboulette</div></div><div class="menu-item-price">$6.400</div></div>
-            <div class="menu-item"><div><div class="menu-item-name">Roastbeef</div><div class="menu-item-desc">Cebolla caramelizada, pepinillos y mostaza</div></div><div class="menu-item-price">$6.400</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Vegano</div><div class="menu-item-desc">Mix de vegetales salteados, berenjena, zapallo italiano, pesto y hummus de garbanzos</div></div><div class="menu-item-price">$6.400</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Salmón</div><div class="menu-item-desc">Salmón ahumado en frío, palta, queso crema y ciboulette</div></div><div class="menu-item-price">$7.500</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Roastbeef</div><div class="menu-item-desc">Carne de vacuno, queso mantecoso, cebolla caramelizada, pepinillos y aderezo de mostaza</div></div><div class="menu-item-price">$8.500</div></div>
           </div>
         </div>
         <div class="menu-group">
           <h3>Extras</h3>
           <div class="menu-grid">
-            <div class="menu-item"><div><div class="menu-item-name">Queso, tomate o palta</div></div><div class="menu-item-price">$1.500</div></div>
-            <div class="menu-item"><div><div class="menu-item-name">Salmón, roastbeef o jamón acaramelado</div></div><div class="menu-item-price">$2.000</div></div>
-            <div class="menu-item"><div><div class="menu-item-name">Mantequilla, mermelada, hummus, aderezos o huevo</div></div><div class="menu-item-price">$1.000</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Queso (mantecoso, cabra o crema-ciboulette), palta, huevo, tomate o pesto</div></div><div class="menu-item-price">$1.500</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Salmón ahumado o roastbeef</div></div><div class="menu-item-price">$3.000</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Jamón acaramelado</div></div><div class="menu-item-price">$2.000</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Mantequilla sin sal, mermelada, hummus de garbanzo o aderezos (mostaza, aceto balsámico, agridulce)</div></div><div class="menu-item-price">$1.000</div></div>
           </div>
         </div>
       </div>
@@ -375,7 +481,7 @@
           <h3>Brunch</h3>
           <div class="menu-grid">
             <div class="menu-item"><div><div class="menu-item-name">Brunch tradicional</div><div class="menu-item-desc">Mix de tostadas, mantequilla, mermelada, huevos con jamón o palta, más medialuna y café</div></div><div class="menu-item-price">$10.200</div></div>
-            <div class="menu-item"><div><div class="menu-item-name">Pochito</div><div class="menu-item-desc">2 huevos pochados, tostón de hogaza, salmón ahumado, palta, aderezos, hummus + pan de chocolate y café</div></div><div class="menu-item-price">$12.900</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Pochito</div><div class="menu-item-desc">2 huevos pochados, tostón de hogaza, salmón ahumado, palta, aderezos (mostaza, agridulce, aceto balsámico), untable de hummus a elección (garbanzo, cilantro o pimentón) + pan de chocolate</div></div><div class="menu-item-price">$12.900</div></div>
             <div class="menu-item"><div><div class="menu-item-name">A la pinta</div><div class="menu-item-desc">Sándwich a elección con tarta de frambuesa o manzana y café</div></div><div class="menu-item-price">$12.900</div></div>
           </div>
         </div>
@@ -390,21 +496,21 @@
         <div class="menu-group">
           <h3>Café</h3>
           <div class="menu-grid">
-            <div class="menu-item"><div><div class="menu-item-name">Espresso</div></div><div class="menu-item-price">$1.900</div></div>
-            <div class="menu-item"><div><div class="menu-item-name">Lungo</div></div><div class="menu-item-price">$2.000</div></div>
-            <div class="menu-item"><div><div class="menu-item-name">Americano</div></div><div class="menu-item-price">$2.000</div></div>
-            <div class="menu-item"><div><div class="menu-item-name">Macchiato</div></div><div class="menu-item-price">$2.200</div></div>
-            <div class="menu-item"><div><div class="menu-item-name">Cortado</div></div><div class="menu-item-price">$2.700</div></div>
-            <div class="menu-item"><div><div class="menu-item-name">Flat White</div></div><div class="menu-item-price">$2.700</div></div>
-            <div class="menu-item"><div><div class="menu-item-name">Cappuccino</div></div><div class="menu-item-price">$3.200</div></div>
-            <div class="menu-item"><div><div class="menu-item-name">Latte</div></div><div class="menu-item-price">$3.600</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Espresso</div><div class="menu-item-desc">30 ml · taza corta</div></div><div class="menu-item-price">$1.900</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Lungo</div><div class="menu-item-desc">60 ml · taza corta, se termina con agua</div></div><div class="menu-item-price">$2.000</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Americano</div><div class="menu-item-desc">60 ml · taza media, se termina con agua</div></div><div class="menu-item-price">$2.000</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Macchiato</div><div class="menu-item-desc">60 ml · taza corta, espuma de leche</div></div><div class="menu-item-price">$2.200</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Cortado</div><div class="menu-item-desc">30 ml · taza media, leche vaporizada, poca espuma</div></div><div class="menu-item-price">$2.700</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Flat White</div><div class="menu-item-desc">60 ml · leche vaporizada</div></div><div class="menu-item-price">$2.700</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Cappuccino</div><div class="menu-item-desc">60 ml · taza larga, leche vaporizada y espuma</div></div><div class="menu-item-price">$3.200</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Latte</div><div class="menu-item-desc">30 ml · taza larga, leche vaporizada</div></div><div class="menu-item-price">$3.600</div></div>
           </div>
         </div>
         <div class="menu-group">
           <h3>Secretos de la casa</h3>
           <div class="menu-grid">
             <div class="menu-item"><div><div class="menu-item-name">Espresso naranja</div></div><div class="menu-item-price">$3.100</div></div>
-            <div class="menu-item"><div><div class="menu-item-name">Caramel macchiato</div></div><div class="menu-item-price">$4.500</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Caramel macchiato</div><div class="menu-item-desc">60 ml · shot de vainilla, espuma y shot de caramelo</div></div><div class="menu-item-price">$4.500</div></div>
             <div class="menu-item"><div><div class="menu-item-name">Espresso tonic</div></div><div class="menu-item-price">$4.500</div></div>
           </div>
         </div>
@@ -418,7 +524,7 @@
             <div class="menu-item"><div><div class="menu-item-name">Mokaccino</div></div><div class="menu-item-price">$3.500</div></div>
             <div class="menu-item"><div><div class="menu-item-name">Jugo de naranja natural</div></div><div class="menu-item-price">$3.500</div></div>
             <div class="menu-item"><div><div class="menu-item-name">Chocolate caliente</div></div><div class="menu-item-price">$4.700</div></div>
-            <div class="menu-item"><div><div class="menu-item-name">Agua mineral o bebida en lata</div></div><div class="menu-item-price">$1.500</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Agua mineral o bebida en lata</div><div class="menu-item-desc">Benedictino 500 cc (con y sin gas) o lata 350 ml</div></div><div class="menu-item-price">$1.500</div></div>
           </div>
           <p class="menu-note">Extras: shot extra o descafeinado +$500 · syrup o bebida vegetal +$700 · versión "iced" +$500</p>
         </div>
@@ -682,7 +788,7 @@
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
           <div>
             <h3>Horario <span class="open-status open-status--light" data-open-status></span></h3>
-            <p>Lunes a viernes: 8:00 - 20:00<br>S&aacute;bado: 9:00 - 15:00<br>Domingo: 9:00 - 14:00</p>
+            <p>Lunes a viernes: 8:00 - 20:00<br>S&aacute;bado: 9:00 - 15:00<br>Domingo: 9:00 - 14:00<br><strong class="holiday-note">Cerrado el 25 de diciembre y el 1 de enero</strong></p>
           </div>
         </div>
         <div class="info-item">
@@ -799,6 +905,6 @@
   </div>
 </nav>
 
-<script src="js/main.js?v=9" defer></script>
+<script src="js/main.js?v=10" defer></script>
 </body>
 </html>
