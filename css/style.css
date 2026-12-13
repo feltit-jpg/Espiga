@@ -972,7 +972,7 @@ section[id]{ scroll-margin-top: 76px; }
 .nav-group h3 small, .nav-col h3 small{ font-family: var(--font-sans); font-size: 13px; font-weight:500; color:#f3d9a4; }
 .nav-grid{ display:grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .nav-item{ background:#fff7ea; color: var(--dark); border-radius: 12px; overflow:hidden; display:flex; flex-direction:column; box-shadow: 0 10px 26px rgba(0,0,0,.18); }
-.nav-item img{ width:100%; aspect-ratio: 4/3; object-fit:cover; display:block; }
+.nav-item img{ width:100%; height:auto; aspect-ratio: 4/3; object-fit:cover; object-position:center 60%; display:block; }
 .nav-item-body{ padding: 16px 18px 18px; display:flex; flex-direction:column; gap:6px; flex:1; }
 .nav-item-body h4{ font-family: var(--font-serif); font-size: 20px; margin:0; }
 .nav-item-body p{ font-size: 14px; color:#514f48; margin:0; text-align:left; flex:1; }
